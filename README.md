@@ -1,5 +1,7 @@
-# Vue 3 + Vite
+this is a clinic website created by using vue.js framework
 
-This template should help get you started developing with Vue 3 in Vite. The template uses Vue 3 `<script setup>` SFCs, check out the [script setup docs](https://v3.vuejs.org/api/sfc-script-setup.html#sfc-script-setup) to learn more.
+NAMES: 
+.TWIZERE Justin
+.NIYONKURU Liliane
 
-Learn more about IDE Support for Vue in the [Vue Docs Scaling up Guide](https://vuejs.org/guide/scaling-up/tooling.html#ide-support).
+CLASS: L3 SOD A
